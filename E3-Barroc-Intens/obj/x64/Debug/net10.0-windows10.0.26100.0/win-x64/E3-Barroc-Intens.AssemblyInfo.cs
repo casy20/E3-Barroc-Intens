@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("E3-Barroc-Intens")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+32b6c673fefeef812c5fb78a4df79333ff9cc0b0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38309f4907d72226b7c245b35273e33cddff2515")]
 [assembly: System.Reflection.AssemblyProductAttribute("E3-Barroc-Intens")]
 [assembly: System.Reflection.AssemblyTitleAttribute("E3-Barroc-Intens")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

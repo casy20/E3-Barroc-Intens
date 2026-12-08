@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6F544772-8745-2D97-853A-FB40881ACC34}|E3-Barroc-Intens\\E3-Barroc-Intens.csproj|c:\\users\\djino\\source\\repos\\e3-barroc-intens\\e3-barroc-intens\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F544772-8745-2D97-853A-FB40881ACC34}|E3-Barroc-Intens\\E3-Barroc-Intens.csproj|solutionrelative:e3-barroc-intens\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6F544772-8745-2D97-853A-FB40881ACC34}|E3-Barroc-Intens\\E3-Barroc-Intens.csproj|c:\\users\\djino\\source\\repos\\e3-barroc-intens\\e3-barroc-intens\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6F544772-8745-2D97-853A-FB40881ACC34}|E3-Barroc-Intens\\E3-Barroc-Intens.csproj|solutionrelative:e3-barroc-intens\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
@@ -35,6 +39,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "E3-Barroc-Intens\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\Model\\Employee.cs",
+              "RelativeToolTip": "E3-Barroc-Intens\\Model\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T10:05:10.959Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "E3-Barroc-Intens\\Data\\AppDbContext.cs",
