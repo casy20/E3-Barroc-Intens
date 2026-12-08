@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\CasBu\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj": {}
+    "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj": {}
   },
   "projects": {
-    "C:\\Users\\CasBu\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj": {
+    "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\CasBu\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj",
+        "projectUniqueName": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj",
         "projectName": "E3-Barroc-Intens",
-        "projectPath": "C:\\Users\\CasBu\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj",
-        "packagesPath": "C:\\Users\\CasBu\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\CasBu\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\obj\\",
+        "projectPath": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\E3-Barroc-Intens.csproj",
+        "packagesPath": "C:\\Users\\djino\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\djino\\source\\repos\\E3-Barroc-Intens\\E3-Barroc-Intens\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\CasBu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\djino\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -52,6 +52,10 @@
           "framework": "net10.0-windows10.0.26100",
           "targetAlias": "net10.0-windows10.0.26100.0",
           "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
             "Microsoft.Windows.SDK.BuildTools": {
               "target": "Package",
               "version": "[*, )"
@@ -63,6 +67,14 @@
             "Microsoft.WindowsAppSDK": {
               "target": "Package",
               "version": "[*, )"
+            },
+            "MySqlConnector": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             }
           },
           "imports": [
